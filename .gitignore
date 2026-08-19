@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.venv*/
+
+# IDE / editor
+.vscode/
+.idea/
+.kilo/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / models (optional - uncomment if you don't want to push large files)
+# credit_fraud.pkl
+# *.csv
+# *.zip

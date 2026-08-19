@@ -16,14 +16,10 @@ The API was built with FastAPI and can be found [here.](https://credit-fraud-ml-
 
 The notebook, model and documentation(Dockerfiles, FastAPI script, Streamlit App script) are available on [GitHub.](https://github.com/Nneji123/Credit-Card-Fraud-Detection)        
 
-**Made by Group 3 Zummit Africa AI/ML Team**
+**Made by Awais**
 
 **Contributors:** 
-- **Hilary Ifezue(Group Lead)**
-- **Nneji Ifeanyi**
-- **Somtochukwu Ogechi**
-- **ThankGod Omieje**
-- **Kachukwu Okoh**
+- **Awais**
 """)
 
 
@@ -90,7 +86,7 @@ if st.button("Detection Result"):
     8. System Flag Fraud Status(Transaction amount greater than $200000): {isflaggedfraud}
                 """)
 
-    res = re.post(f"https://credit-fraud-ml-api.herokuapp.com/predict",json=values)
+    res = re.post(f"http://localhost:8000/predict",json=values)
     json_str = json.dumps(res.json())
     resp = json.loads(json_str)
     
